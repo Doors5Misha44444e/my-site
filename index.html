@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зв'яжіться зі мною — Михайло</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="particles" id="particles"></div>
+
+    <div class="neon-line neon-line-1"></div>
+    <div class="neon-line neon-line-2"></div>
+    <div class="neon-line neon-line-3"></div>
+
+    <div class="main-wrapper">
+    
+        <div class="slide slide-active" id="slide-0">
+            <div class="card hero-card">
+                <div class="avatar-ring">
+                    <div class="avatar">
+                        <i class="ti ti-user-circle"></i>
+                    </div>
+                </div>
+                <h1 class="glitch" data-text="Михайло">Михайло</h1>
+                <p class="subtitle typing-text">Розробник • Креатор • Мрійник</p>
+                <button class="neon-btn" id="startBtn">
+                    <i class="ti ti-arrow-right"></i>
+                    <span>Далі</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-1">
+            <div class="card contact-card">
+                <div class="card-header">
+                    <i class="ti ti-address-book header-icon"></i>
+                    <h2>Зв'яжіться зі мною</h2>
+                </div>
+
+                <div class="contact-list">
+                    <div class="contact-item" data-action="user" tabindex="0" style="--delay: 0.1s">
+                        <div class="icon-wrapper icon-user">
+                            <i class="ti ti-user"></i>
+                            <div class="icon-ripple"></div>
+                        </div>
+                        <div class="contact-info">
+                            <span class="label">Ім'я</span>
+                            <span class="value">Михайло</span>
+                        </div>
+                        <i class="ti ti-chevron-right arrow"></i>
+                    </div>
+
+                    <div class="contact-item" data-action="mail" tabindex="0" style="--delay: 0.2s">
+                        <div class="icon-wrapper icon-mail">
+                            <i class="ti ti-mail"></i>
+                            <div class="icon-ripple"></div>
+                        </div>
+                        <div class="contact-info">
+                            <span class="label">Пошта</span>
+                            <span class="value">krivenkomihailo3@gmail.com</span>
+                        </div>
+                        <i class="ti ti-chevron-right arrow"></i>
+                    </div>
+
+                    <div class="contact-item" data-action="github" tabindex="0" style="--delay: 0.3s">
+                        <div class="icon-wrapper icon-github">
+                            <i class="ti ti-brand-github"></i>
+                            <div class="icon-ripple"></div>
+                        </div>
+                        <div class="contact-info">
+                            <span class="label">GitHub</span>
+                            <span class="value">Doors5Misha44444e</span>
+                        </div>
+                        <i class="ti ti-chevron-right arrow"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <button class="neon-btn btn-back" id="backBtn">
+                        <i class="ti ti-arrow-left"></i>
+                        <span>Назад</span>
+                    </button>
+                    <button class="neon-btn btn-next" id="nextBtn">
+                        <span>Далі</span>
+                        <i class="ti ti-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-2">
+            <div class="card thanks-card">
+                <div class="firework-icon">
+                    <i class="ti ti-sparkles"></i>
+                </div>
+                <h2 class="thanks-title">Дякую за увагу!</h2>
+                <p class="thanks-sub">Буду радий співпраці 💙💛</p>
+                <div class="social-row">
+                    <a href="mailto:krivenkomihailo3@gmail.com" class="social-circle" title="Пошта">
+                        <i class="ti ti-mail"></i>
+                    </a>
+                    <a href="https://github.com/Doors5Misha44444e" target="_blank" class="social-circle" title="GitHub">
+                        <i class="ti ti-brand-github"></i>
+                    </a>
+                </div>
+                <button class="neon-btn btn-back" id="restartBtn">
+                    <i class="ti ti-arrow-left"></i>
+                    <span>На початок</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-indicators">
+        <span class="dot dot-active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+    </div>
+
+    <div class="toast" id="toast">
+        <i class="ti" id="toastIcon"></i>
+        <span id="toastMsg"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
